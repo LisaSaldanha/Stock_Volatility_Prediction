@@ -1,0 +1,65 @@
+# DEEP LEARNING & NEURAL NETWORKS
+# ================================
+tensorflow==2.20.0
+# A powerful library for building and training AI models
+# Used for creating neural networks and deep learning models
+
+# DATA PROCESSING & ANALYSIS
+# ===========================
+pandas==2.0.0
+# Makes it easy to work with data in tables (like Excel spreadsheets)
+# Great for organizing, cleaning, and manipulating data
+
+numpy==1.24.0
+# Fast math library for working with numbers and arrays
+# Powers a lot of the math behind machine learning
+
+scikit-learn==1.3.0
+# A toolkit with common machine learning algorithms
+# Includes tools for classification, regression, and data preprocessing
+
+# USER INTERFACE & VISUALIZATION
+# ===============================
+streamlit==1.28.0
+# Turns Python code into interactive web apps quickly
+# No need to learn web development - just write Python
+
+plotly==5.17.0
+# Creates beautiful, interactive charts and graphs
+# Better looking and more interactive than basic plotting tools
+
+# FINANCIAL DATA
+# ===============
+yfinance==0.2.32
+# Downloads stock market data from Yahoo Finance
+# Gets historical prices, volumes, and other financial info
+
+ta==0.10.2
+# Technical analysis library for trading indicators
+# Calculates things like moving averages, RSI, MACD (signals traders use)
+
+# MODEL SAVING & OPTIMIZATION
+# ============================
+joblib==1.3.0
+# Saves and loads trained models to/from files
+# Lets you reuse a model without retraining it
+
+xgboost==2.0.0
+# A super-fast, accurate machine learning algorithm
+# Great for predictions and competitions (often wins)
+
+lightgbm==4.0.0
+# Another fast machine learning algorithm (similar to XGBoost)
+# Slightly different approach, sometimes better on certain datasets
+
+optuna==3.14.0
+# Automatically finds the best settings (hyperparameters) for your model
+# Like a smart assistant testing different combinations to find what works best
+
+# HANDLING IMBALANCED DATA
+# =========================
+imbalanced-learn==0.11.0
+# Tools for dealing with unbalanced datasets
+# Example: If you have 1000 "good" examples but only 10 "bad" ones
+# This library helps balance the data so the model learns both cases
+

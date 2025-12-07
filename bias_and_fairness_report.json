@@ -1,0 +1,27 @@
+{
+  "stock_variance": {
+    "mean_accuracy": 0.9620761690502974,
+    "std_deviation": 0.004836868694614309,
+    "max_min_gap": 0.015748031496062964,
+    "fairness_rating": "FAIR"
+  },
+  "class_performance_gap": {
+    "low_volatility_acc": 0.9562147274293137,
+    "high_volatility_acc": 0.9673401539555802,
+    "gap": 0.011125426526266469,
+    "fairness_rating": "FAIR"
+  },
+  "sector_bias": {
+    "tech_stocks_acc": 0.9644263217097863,
+    "non_tech_acc": 0.9589426321709786,
+    "gap": 0.0054836895388076234,
+    "fairness_rating": "FAIR"
+  },
+  "volatility_regime_bias": {
+    "high_vol_acc": 0.9649890590809628,
+    "low_vol_acc": 0.9594907407407407,
+    "gap": 0.005498318340222075,
+    "fairness_rating": "FAIR"
+  },
+  "temporal_bias_risk": "HIGH - Model trained only on 2016-2024 data"
+}
